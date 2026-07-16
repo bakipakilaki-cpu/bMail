@@ -1,0 +1,6 @@
+{
+  "name": "BMail",
+  "description": "Multi-account mail client with Gmail, Outlook, Yahoo, Zoho, and FTP integration, featuring elegant dark/light themes and Gemini AI reply drafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
